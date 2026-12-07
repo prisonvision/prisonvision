@@ -1,12 +1,11 @@
 ## <br><p align="center"> PUZZLES / INNEY / REDSIE
 <br><p align="center"> <br><p align="center">![image](https://files.catbox.moe/sozlmz.png)
-<br><p align="center">![image](https://wilardo.crd.co/assets/images/gallery23/32d30778_original.gif?v=6e1c5ef2)  ![image](https://wilardo.crd.co/assets/images/gallery23/32d30778_original.gif?v=6e1c5ef2)
-<br><p align="center">![image](https://wilardo.crd.co/assets/images/gallery19/01f8a13f_original.gif?v=6e1c5ef2)
 
 
 <br><p align="center"> My HEAD, my RULES. SMILE!
 
-<br><p align="center"> ![image](https://wilardo.crd.co/assets/images/gallery05/102ed98d_original.gif?v=6e1c5ef2)
+
+
 
 
 
