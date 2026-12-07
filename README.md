@@ -1,5 +1,5 @@
 ## <br><p align="center"> PUZZLES / INNEY / REDSIE
-<br><p align="center"> <br><p align="center">![image](https://files.catbox.moe/sozlmz.png)
+<br><p align="center"> <br><p align="center">![gif](https://files.catbox.moe/uu30tl.mp4)
 
 
 <br><p align="center"> My HEAD, my RULES. SMILE!
