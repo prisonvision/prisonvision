@@ -19,3 +19,9 @@ proshippers, darkshippers, zoos, pedos / preds . .
       
    I FREELY BLOCK
 </details>
+
+MY BEST FRIENDS:
+https://github.com/TyePond, https://github.com/nnovalitee
+
+MY BOYFRIEND!!!!!:
+https://github.com/zedaemo
