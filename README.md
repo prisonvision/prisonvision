@@ -21,7 +21,8 @@ proshippers, darkshippers, zoos, pedos / preds . .
 </details>
 
 MY BEST FRIENDS:
-https://github.com/TyePond, https://github.com/nnovalitee
+[Citrus/Tye](https://github.com/TyePond), [Astro/Reprieve](https://github.com/nnovalitee
+)
 
 MY BOYFRIEND!!!!!:
-https://github.com/zedaemo
+[Ze](https://github.com/zedaemo)
