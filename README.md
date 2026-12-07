@@ -20,9 +20,9 @@ proshippers, darkshippers, zoos, pedos / preds . .
    I FREELY BLOCK
 </details>
 
+MY BOYFRIEND!!!!!:
+[Ze](https://github.com/zedaemo)
+
 MY BEST FRIENDS:
 [Citrus/Tye](https://github.com/TyePond), [Astro/Reprieve](https://github.com/nnovalitee
 )
-
-MY BOYFRIEND!!!!!:
-[Ze](https://github.com/zedaemo)
