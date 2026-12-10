@@ -17,6 +17,8 @@ proshippers, darkshippers, zoos, pedos / preds . .
   Generally just stay away if you're known to bring problems with you, I don't like getting myself into drama.
    <br><p align="center"> 
       
+   If you're a Mr. Puzzles yumeshipper/selfshipper you're free to int just don't bring it up around me
+
    I FREELY BLOCK
 </details>
 
