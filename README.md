@@ -1,7 +1,7 @@
 ## <br><p align="center"> PUZZLES / INNEY / REDSIE
 <br><p align="center"> <br><p align="center">![image](https://files.catbox.moe/sozlmz.png)
 
-<br><p align="center"> <br><p align="center">![image](https://files.catbox.moe/o0wptq.png)
+<br><p align="center"> <br><p align="center">![image](https://files.catbox.moe/gd63kt.png)
 
 <br><p align="center"> My HEAD, my RULES. SMILE!
 
